@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GhostMode Link Shield</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 14px;
+        width: 280px;
+        font-family: system-ui, sans-serif;
+        background: #0a0e14;
+        color: #e8eaed;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 6px;
+      }
+      p {
+        font-size: 12px;
+        color: #9aa0a6;
+        margin: 0 0 12px;
+        line-height: 1.4;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        color: #9aa0a6;
+        margin-bottom: 4px;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid #333;
+        background: #141a22;
+        color: #e8eaed;
+        font-size: 11px;
+        margin-bottom: 10px;
+      }
+      button {
+        width: 100%;
+        padding: 9px;
+        border: none;
+        border-radius: 8px;
+        background: #3dd68c;
+        color: #041208;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .status {
+        margin-top: 8px;
+        font-size: 11px;
+        color: #7dffb0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🛡 Link Shield</h1>
+    <p>Intercepts external link clicks and analyzes them before you open.</p>
+    <label for="api">API URL</label>
+    <input id="api" type="url" placeholder="http://127.0.0.1:8000" />
+    <label style="display:flex;align-items:center;gap:8px;margin:8px 0;font-size:13px">
+      <input type="checkbox" id="enabled" checked />
+      Intercept links before opening
+    </label>
+    <button id="save">Save settings</button>
+    <p class="status" id="status"></p>
+    <script src="popup.js"></script>
+  </body>
+</html>
